@@ -2,7 +2,10 @@
 
 To install Tunnel CRM follow steps below:
 
-1. Clone this repository to your system/server
+1. Clone this repository to your system/server Or run following command
+   ```
+     composer create-project cvirando/tunnelcrm
+   ```
 2. make new copy of `.env.example` and name it `.env`
 3. Set values in `.env` file to your system/server settings (i.e. Name,URL,Database,Mail, etc.)
 4. Install dependencies by this command
