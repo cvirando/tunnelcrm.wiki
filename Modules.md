@@ -1,4 +1,4 @@
-### How To Download modules
+### How to download modules
 
 We have provide installation guide in your admin panel to download each module. You can install modules by using composer command like:
 
