@@ -1,0 +1,1 @@
+We would like to extend our thanks to the following sponsors for funding Tunnel CRM development. If you are interested in becoming a sponsor, please visit the Tunnel CRM [Sponsor page](https://github.com/sponsors/robertnicjoo).
